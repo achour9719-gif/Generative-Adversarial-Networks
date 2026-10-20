@@ -1,0 +1,41 @@
+# ---- Data (not redistributed) ----
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.parquet
+data/
+
+# ---- Model checkpoints and generated arrays (large binary artifacts) ----
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.pkl
+
+# ---- Jupyter / Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ---- Secrets / local config ----
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- Local backup of the pre-revision notebook and artifacts ----
+backup/

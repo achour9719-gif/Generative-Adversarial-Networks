@@ -1,0 +1,10 @@
+# Packages imported by returnsGANs_clean.ipynb.
+# Versions in comments are those of the environment the notebook was last run in
+# (Python 3.13.9, Anaconda). Python >= 3.12 is required (f-string syntax in section 8).
+numpy        # 2.3.5
+pandas       # 2.3.3
+openpyxl     # 3.1.5  - used implicitly by pandas.read_excel for .xlsx
+matplotlib   # 3.10.6
+scipy        # 1.16.3
+torch        # 2.13.0 (CPU build)
+jupyter      # to open and run the notebook
